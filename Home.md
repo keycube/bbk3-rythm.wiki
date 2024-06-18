@@ -336,14 +336,14 @@ WIP
 ## Python
 https://wiki.seeedstudio.com/XIAO_BLE/<br>
 https://learn.adafruit.com/circuitpython-essentials/circuitpython-essentials<br>
-https://learn.adafruit.com/welcome-to-circuitpython/overview<\br>
-https://docs.circuitpython.org/projects/lsm6dsox/en/latest/<\br>
-https://github.com/koenvervloesem/BTHome-Inertial-Sensor-in-CircuitPython<\br>
-https://www.seeedstudio.com/Seeed-XIAO-BLE-Sense-nRF52840-p-5253.html<\br>
-https://learn.adafruit.com/custom-hid-devices-in-circuitpython?view=all<\br>
+https://learn.adafruit.com/welcome-to-circuitpython/overview<br>
+https://docs.circuitpython.org/projects/lsm6dsox/en/latest/<br>
+https://github.com/koenvervloesem/BTHome-Inertial-Sensor-in-CircuitPython<br>
+https://www.seeedstudio.com/Seeed-XIAO-BLE-Sense-nRF52840-p-5253.html<br>
+https://learn.adafruit.com/custom-hid-devices-in-circuitpython?view=all<br>
 
 ## C++
 A lot of the current code is from built in examples provided by the libraries downloaded or already on the board
-https://github.com/adafruit/Adafruit_NeoPixel<\br>
-https://github.com/adafruit/Adafruit_TinyUSB_Arduino<\br>
-https://github.com/Seeed-Studio/Seeed_Arduino_LSM6DS3<\br>
+https://github.com/adafruit/Adafruit_NeoPixel<br>
+https://github.com/adafruit/Adafruit_TinyUSB_Arduino<br>
+https://github.com/Seeed-Studio/Seeed_Arduino_LSM6DS3<br>
