@@ -334,7 +334,7 @@ WIP
 # Links used during this project
 
 ## Python
-https://wiki.seeedstudio.com/XIAO_BLE/
+https://wiki.seeedstudio.com/XIAO_BLE/</br>
 https://learn.adafruit.com/circuitpython-essentials/circuitpython-essentials
 https://learn.adafruit.com/welcome-to-circuitpython/overview
 https://docs.circuitpython.org/projects/lsm6dsox/en/latest/
