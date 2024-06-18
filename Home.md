@@ -334,8 +334,8 @@ WIP
 # Links used during this project
 
 ## Python
-https://wiki.seeedstudio.com/XIAO_BLE/<\br>
-https://learn.adafruit.com/circuitpython-essentials/circuitpython-essentials<\br>
+https://wiki.seeedstudio.com/XIAO_BLE/<br>
+https://learn.adafruit.com/circuitpython-essentials/circuitpython-essentials<br>
 https://learn.adafruit.com/welcome-to-circuitpython/overview<\br>
 https://docs.circuitpython.org/projects/lsm6dsox/en/latest/<\br>
 https://github.com/koenvervloesem/BTHome-Inertial-Sensor-in-CircuitPython<\br>
