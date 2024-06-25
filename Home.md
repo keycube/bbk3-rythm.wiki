@@ -351,3 +351,8 @@ https://github.com/Seeed-Studio/Seeed_Arduino_LSM6DS3<br>
 ## Gamepad Tests
 
 https://hardwaretester.com/gamepad<br>
+
+## Unity
+
+https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/manual/Layouts.html <br>
+https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/manual/HID.html<br>
