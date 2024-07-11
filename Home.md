@@ -223,3 +223,4 @@ https://hardwaretester.com/gamepad<br>
 
 https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/manual/Layouts.html <br>
 https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/manual/HID.html<br>
+https://forum.unity.com/threads/new-input-system-custom-input-device-analog-reading-as-0-1-0-1-for-1-1.1116076/<br>
