@@ -208,6 +208,7 @@ https://docs.circuitpython.org/projects/lsm6dsox/en/latest/<br>
 https://github.com/koenvervloesem/BTHome-Inertial-Sensor-in-CircuitPython<br>
 https://www.seeedstudio.com/Seeed-XIAO-BLE-Sense-nRF52840-p-5253.html<br>
 https://learn.adafruit.com/custom-hid-devices-in-circuitpython?view=all<br>
+https://circuitpython-joystickxl.readthedocs.io/en/stable/intro.html<br>
 
 ## C++
 A lot of the current code is from built from examples provided by the libraries downloaded or already on the board<br>
